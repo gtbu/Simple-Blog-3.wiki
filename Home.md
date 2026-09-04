@@ -22,6 +22,37 @@ gpOutput::GetGadget('Simple_Blog_Archives');
 $area_content = ob_get_clean();
 gpOutput::Area('Simple-Blog-Archives-Gadget', $area_content);
 ````
+in cases when you get - with active debugger - an area-error, changing the code like 
+`````
+// Register a main area for the sidebar
+$gpOutput::Area('Sidebar_Menu', '<ul class="menu-list"><li>Home</li><li>About</li></ul>');
+
+// Register an area to be filled dynamically later
+$gpOutput::Area('Dynamic_Content', '<!-- JS/PHP content goes here later -->');
+
+
+// --- PHASE 2: TRIGGERING MANUAL OUTPUT (The Flush) ---
+
+echo "<h1>Welcome to the page!</h1>";
+echo "<p>This text appears BEFORE the sidebar loads.</p>";
+
+// *** THE FLUSH IS CALLED HERE ***
+// This forces the system to immediately output the content of 'Sidebar_Menu' and 'Dynamic_Content'.
+gpOutput::Flush();
+
+// --- PHASE 3: FURTHER OUTPUT (The rest of the code) ---
+
+echo "<hr>";
+echo "<h2>This text appears AFTER the flush!</h2>";
+
+// If you request an area again here, it will also be output,
+// but the flush has already handled the bulk of the work.
+echo '<div class="footer-area">'; 
+echo gpOutput::Get('Sidebar_Menu'); // Executed again, but since it was already in the buffer, output is fast.
+echo '</div>';
+````
+may solve the problem 
+
 
 Since php8.1 are the obsolete date-time-functions a problem. A [strftime.php](https://github.com/gtbu/Typesetter-5.3-p8/tree/main/include/thirdparty/time)  with the namespace intltime was added.
 
