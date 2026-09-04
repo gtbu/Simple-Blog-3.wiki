@@ -54,9 +54,9 @@ echo '</div>';
 may solve the problem 
 
 
-Since php8.1 are the obsolete date-time-functions a problem. A [strftime.php](https://github.com/gtbu/Typesetter-5.3-p8/tree/main/include/thirdparty/time)  with the namespace intltime was added.
+***
 
-With the Typesetter 5.3.1 - master of August 25 the [symfony polyfills](https://github.com/gtbu/Typesetter-5.3-p8/tree/main/include/thirdparty/polyfills) add such missing functions.
+Since php8.1 are the obsolete date-time-functions a problem. A [strftime.php](https://github.com/gtbu/Typesetter-5.3-p8/tree/main/include/thirdparty/time)  with the namespace blogtime was added in simple-blog 3.1.
 
 Here an example of a working configuration:
 
