@@ -1,4 +1,4 @@
-Welcome to the Simple-Blog-3.06 wiki!
+Welcome to the Simple-Blog-3 wiki!
 
 The configuration of this [Gadget](https://github.com/gtbu/Typesetter5.2/wiki/Gadgets) is often not quite easy. 
 The getgadget-call should be in the sidebar-code of the theme.  
