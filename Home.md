@@ -71,7 +71,7 @@ Since php8.1 are the obsolete date-time-functions a problem. A [strftime.php](ht
 ***
 
 
-* P-S. The author of the  Bootstrap4-Theme add the Simple-Blog plugin already in the settings.php in the root of the theme - it appears therefore  in the footer of all 4 subthemes - i think it is better to change the code so that the Blog navigations appear only in the right sidebar of the sidebar-theme 
+* P-S. The author of the  Bootstrap4-Theme add the Simple-Blog plugin already in the settings.php in the root of the theme (/ Simple Blog Gadgets in Text Areas.....) - it appears therefore in the footer-textareas of all 4 subthemes - i think it is better to change the code so that the Blog navigations appear only in the right sidebar of the sidebar-theme ---> move the code of line 24 ....38 to the settings.php of the sidebar-theme.
 
 * please give me a comment here under issue to this proposal !
 
