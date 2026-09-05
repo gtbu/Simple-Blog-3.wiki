@@ -60,13 +60,16 @@ may solve the problem
 
 ***
 
+
 Since php8.1 are the obsolete date-time-functions a problem. A [strftime.php](https://github.com/gtbu/Typesetter-5.3-p8/tree/main/include/thirdparty/time)  with the namespace blogtime was added in simple-blog 3.1.
 
 * Here an example of a working configuration:
 
 ![Blog-Configuration](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Addons/sblog.jpg)
 
+
 ***
+
 
 * P-S. The author of the  Bootstrap4-Theme add the Simple-Blog plugin already in the settings.php in the root of the theme - it appears therefore  in the footer of all 4 subthemes - i think it is better to change the code so that the Blog navigations appear only in the right sidebar of the sidebar-theme 
 
