@@ -6,6 +6,7 @@ The getgadget-call should be in the sidebar-code of the theme.
 In the bootstrap4-theme ([settings.php](https://github.com/gtbu/Typesetter-5.3-p8/blob/main/themes/Bootstrap4/settings.php)) the gadget is called
 
 // Simple Blog Gadgets in Text Areas
+
 ````
 ob_start();
 gpOutput::GetGadget('Simple_Blog');
@@ -22,7 +23,9 @@ gpOutput::GetGadget('Simple_Blog_Archives');
 $area_content = ob_get_clean();
 gpOutput::Area('Simple-Blog-Archives-Gadget', $area_content);
 ````
+
 in cases when you get - with active debugger - an area-error, changing the code like 
+
 `````
 // Register a main area for the sidebar
 $gpOutput::Area('Sidebar_Menu', '<ul class="menu-list"><li>Home</li><li>About</li></ul>');
@@ -50,6 +53,7 @@ echo "<h2>This text appears AFTER the flush!</h2>";
 echo '<div class="footer-area">'; 
 echo gpOutput::Get('Sidebar_Menu'); // Executed again, but since it was already in the buffer, output is fast.
 echo '</div>';
+
 ````
 may solve the problem 
 
@@ -60,7 +64,7 @@ Since php8.1 are the obsolete date-time-functions a problem. A [strftime.php](ht
 
 * Here an example of a working configuration:
 
-![alt](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Addons/sblog.jpg)
+![Configuration](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Addons/sblog.jpg)
 
 ***
 
