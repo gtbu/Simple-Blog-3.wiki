@@ -64,7 +64,7 @@ Since php8.1 are the obsolete date-time-functions a problem. A [strftime.php](ht
 
 * Here an example of a working configuration:
 
-![Configuration](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Addons/sblog.jpg)
+![Blog-Configuration](https://github.com/gtbu/Typesetter5-Versions-Themes-Plugins/blob/main/x_Addons/sblog.jpg)
 
 ***
 
