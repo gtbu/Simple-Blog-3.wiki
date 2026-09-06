@@ -7,6 +7,7 @@ In the bootstrap4-theme ([settings.php](https://github.com/gtbu/Typesetter-5.3-p
 
 // Simple Blog Gadgets in Text Areas
 
+for settings.php
 ````
 ob_start();
 gpOutput::GetGadget('Simple_Blog');
@@ -22,6 +23,21 @@ ob_start();
 gpOutput::GetGadget('Simple_Blog_Archives');
 $area_content = ob_get_clean();
 gpOutput::Area('Simple-Blog-Archives-Gadget', $area_content);
+````
+
+in the sidebar-code of the template.php of the theme 👍(included in <? php.....> !) : 
+````
+if( gpOutput::GadgetExists('Simple_Blog') ){
+gpOutput::GetArea('Simple-Blog-Gadget', ''); // as defined in settings.php					}
+
+if( gpOutput::GadgetExists('Simple_Blog_Categories') ){
+gpOutput::GetArea('Simple-Blog-Categories-Gadget', ''); // as defined in settings.php
+						}
+
+if( gpOutput::GadgetExists('Simple_Blog_Archives') ){
+gpOutput::GetArea('Simple-Blog-Archives-Gadget', ''); // as defined in settings.php
+						}
+						?> 
 ````
 
 in cases when you get - with active debugger - an area-error, changing the code like 
