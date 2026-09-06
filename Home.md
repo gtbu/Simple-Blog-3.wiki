@@ -39,6 +39,8 @@ gpOutput::GetArea('Simple-Blog-Archives-Gadget', ''); // as defined in settings.
 						}
 						?> 
 ````
+In some cases gpOutput::GetAllGadgets(); can be used instead.
+
 
 in cases when you get - with active debugger - an area-error, changing the code like 
 
