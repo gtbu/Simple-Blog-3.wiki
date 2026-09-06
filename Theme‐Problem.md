@@ -7,3 +7,5 @@ In the Page Manager, under "All Pages," the pages "Blog" and "Blog Categories" a
 The standard layout is assigned to them there and is inherited by their subpages. 
 
 You can currently change this by opening  the aforementioned pages, clicking the "Options" menupoint at the top of the page, and selecting "Current Layout" -> "Your Blog Layout."
+
+** A modern functioning theme is 'bstrap' -> side .
