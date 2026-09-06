@@ -2,7 +2,7 @@ There is currently an issue with the plugin that is being addressed:
 
 The links follow the format `/Blog/Categoryname`. With the vast majority of themes, clicking a link causes the view to switch from the blog layout to the CMS's standard layout.
 
-In the Page Manager, under "All Pages," the pages "Blog" and "Blog Categories" are visible.
+In the Page Manager, under "All Pages," the pages "**Blog**" and "Blog Categories" are visible.
 
 The standard layout is assigned to them there and is inherited by their subpages. 
 
