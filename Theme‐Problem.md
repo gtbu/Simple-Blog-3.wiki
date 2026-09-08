@@ -8,4 +8,4 @@ The standard layout is assigned to them there and is inherited by their subpages
 
 You can currently change this by opening  the aforementioned pages(like : domain.com/Blog) , clicking the "Options" menupoint at the top of the page, and selecting "Current Layout" -> "Your Blog Layout."
 
-** A modern functioning theme is 'bstrap' -> side .
+** A modern functioning theme is ['bstrap'](https://github.com/gtbu/Typesetter5-Themes) -> side .
