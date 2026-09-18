@@ -5,4 +5,4 @@ In the case of add-on permissions, these buttons are light blue. Hovering the mo
 
 The menupoints of addons which use this rights-management will only appear if the are not withdrawn in the permissions of the usermanagement. 
 
-***  In our case you will strt with : **Admin_Blog **- menupoint
+***  In our case you will strt with : **Admin_Blog** - menupoint
