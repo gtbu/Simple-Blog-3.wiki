@@ -29,14 +29,14 @@ in the sidebar-code of the template.php of the theme 👍(included in <? php....
 ````
 if( gpOutput::GadgetExists('Simple_Blog') ){
 gpOutput::GetArea('Simple-Blog-Gadget', ''); // as defined in settings.php					}
-
+                                            }
 if( gpOutput::GadgetExists('Simple_Blog_Categories') ){
 gpOutput::GetArea('Simple-Blog-Categories-Gadget', ''); // as defined in settings.php
-						}
+					    }
 
 if( gpOutput::GadgetExists('Simple_Blog_Archives') ){
 gpOutput::GetArea('Simple-Blog-Archives-Gadget', ''); // as defined in settings.php
-						}
+					    }
 						?> 
 ````
 * In some cases gpOutput::GetAllGadgets(); can be used instead in the sidebar.
